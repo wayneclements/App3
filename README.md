@@ -44,7 +44,7 @@ Change `DATABASE_URL` in `.env` if you chose a different PostgreSQL password.
 Open the Vite URL shown in the terminal (usually `http://localhost:5173`).
 The frontend checks `GET /api/health`; the API reports whether it can connect to
 PostgreSQL. During development, Vite proxies `/api` requests to the API on port
-3002.
+3002, or to the port specified by `API_PORT`.
 
 ## Build
 
